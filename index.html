@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arun Kaimal | Director - AI & GenAI Programs</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0b0f1a;
+  color: #fff;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+h1 {
+  font-size: 3.5rem;
+}
+
+h2 {
+  color: #00e0ff;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tagline {
+  font-size: 1.4rem;
+  margin-top: 20px;
+  color: #aaa;
+}
+
+.cta {
+  margin-top: 30px;
+}
+
+.cta a {
+  padding: 12px 25px;
+  border-radius: 25px;
+  background: #00e0ff;
+  color: black;
+  text-decoration: none;
+}
+
+.metrics {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.metric {
+  flex: 1;
+  min-width: 200px;
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.metric h3 {
+  font-size: 2.5rem;
+  color: #00e0ff;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.timeline {
+  border-left: 2px solid #00e0ff;
+  padding-left: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Arun Kaimal</h1>
+  <p class="tagline">
+    Director / VP - AI, GenAI & Data Operations <br>
+    Building scalable AI systems that drive business growth
+  </p>
+
+  <div class="cta">
+    <a href="#impact">View Impact</a>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+  <h2>Business Impact at Scale</h2>
+
+  <div class="metrics">
+    <div class="metric">
+      <h3 id="rev">0</h3>
+      <p>Revenue Impact</p>
+    </div>
+
+    <div class="metric">
+      <h3 id="team">0</h3>
+      <p>Global Workforce</p>
+    </div>
+
+    <div class="metric">
+      <h3 id="quality">0</h3>
+      <p>Quality Improvement</p>
+    </div>
+
+    <div class="metric">
+      <h3 id="delivery">0</h3>
+      <p>On-Time Delivery</p>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGY -->
+<section>
+  <h2>How I Scale AI Businesses</h2>
+
+  <div class="card">
+    <p><b>1. Build Scalable Data Foundations</b><br>
+    Designed high-fidelity datasets powering LLMs and GenAI systems.</p>
+
+    <p><b>2. Optimize Global Operations</b><br>
+    Led distributed teams across APAC, EMEA, UCAN ensuring 24/7 execution.</p>
+
+    <p><b>3. Drive Cost & Efficiency</b><br>
+    Used Lean Six Sigma + automation to reduce cost and improve throughput.</p>
+
+    <p><b>4. Align Tech with Business</b><br>
+    Partnered with Product, Engg, and AI teams to accelerate deployment.</p>
+  </div>
+
+</section>
+
+<!-- EXPERIENCE -->
+<section>
+  <h2>Leadership Journey</h2>
+
+  <div class="timeline">
+
+    <div class="card">
+      <h3>Senior Manager — Innodata</h3>
+      <p>Scaled GenAI programs and improved annotation quality significantly</p>
+    </div>
+
+    <div class="card">
+      <h3>Operations Manager — Vaco</h3>
+      <p>Led 150+ workforce and built global localization operations</p>
+    </div>
+
+    <div class="card">
+      <h3>Operations Lead — Cognizant</h3>
+      <p>Delivered AML/KYC compliance operations for global clients</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY HIRE ME -->
+<section>
+  <h2>Why Companies Hire Me</h2>
+
+  <div class="card">
+    <ul>
+      <li>I scale AI programs from 0 → production</li>
+      <li>I bridge AI, operations, and business outcomes</li>
+      <li>I lead large global teams with execution excellence</li>
+      <li>I deliver measurable impact (revenue, quality, efficiency)</li>
+    </ul>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2>Let’s Build the Future of AI</h2>
+
+  <div class="card">
+    <p>Email: arunkaimalb@gmail.com</p>
+    <p>LinkedIn: linkedin.com/in/arunKaimal</p>
+  </div>
+
+</section>
+
+<footer>
+  © Arun Kaimal | Director AI Programs
+</footer>
+
+<script>
+function animate(id, end, suffix="") {
+  let start = 0;
+  let duration = 2000;
+  let stepTime = 50;
+  let steps = duration / stepTime;
+  let increment = end / steps;
+
+  let counter = setInterval(() => {
+    start += increment;
+    if (start >= end) {
+      document.getElementById(id).innerText = end + suffix;
+      clearInterval(counter);
+    } else {
+      document.getElementById(id).innerText = Math.floor(start) + suffix;
+    }
+  }, stepTime);
+}
+
+window.onload = () => {
+  animate("rev", 40, "M+");
+  animate("team", 150, "+");
+  animate("quality", 30, "%+");
+  animate("delivery", 100, "%");
+};
+</script>
+
+</body>
+</html>
